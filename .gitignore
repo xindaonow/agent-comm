@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS / per-machine local state
+.DS_Store
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+*~
+
+# Maintainer-only stash (PRD/SPEC drafts, working notes — not part of public repo)
+.internal/
+
+# Local agent-comm session data
+sessions/
+
+# Local sandbox / test scratch
+/tmp/
+*.log
